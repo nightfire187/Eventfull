@@ -1,0 +1,23 @@
+name: Eventfull
+version: 1.0
+main: com.eventfull.Eventfull
+api-version: '1.21'
+
+authors:
+  - nightfire187
+
+commands:
+  eventfull:
+    description: Main command
+    aliases:
+      - ef
+
+permissions:
+  eventfull.admin:
+    default: op
+
+  eventfull.host:
+    default: true
+
+  eventfull.participant:
+    default: true
