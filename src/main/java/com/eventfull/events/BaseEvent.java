@@ -91,6 +91,25 @@ public class BaseEvent {
      */
     private final Set<UUID> participants =
             new HashSet<>();
+    addParticipant(...)
+    removeParticipant(...)
+    isParticipant(...)
+    
+    /*
+     * Participant count
+     */
+    public int getParticipantCount() {
+
+        return participants.size();
+    }
+
+    /*
+     * Event full check
+     */
+    public boolean isFull() {
+
+        return participants.size() >= maxPlayers;
+    }
 
     /*
      * Event moderators
